@@ -16,11 +16,11 @@ modules:
   - type: dnf
     repos:
       copr:
-        - zhangyi6324/noctalia-shell
+        - lionheartp/Hyprland
     install:
       packages:
         - niri
-        - noctalia-shell
+        - noctalia-git
 
   - type: chezmoi
     repository: "https://github.com/chillpert/dotfiles"
