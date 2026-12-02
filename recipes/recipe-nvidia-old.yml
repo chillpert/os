@@ -5,7 +5,7 @@ name: os-nvidia-old
 description: This is my personal OS image.
 
 base-image: ghcr.io/ublue-os/bazzite-gnome-nvidia
-image-version: stable-44 # noctalia-shell COPR has no Fedora 45 build yet
+image-version: stable
 
 modules:
   - type: files
